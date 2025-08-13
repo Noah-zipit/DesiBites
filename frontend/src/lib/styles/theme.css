@@ -1,0 +1,12 @@
+:root {
+  --primary: #FF9933; /* Warm saffron orange */
+  --secondary: #FFC107; /* Turmeric yellow */
+  --accent: #4CAF50; /* Mint green */
+  --neutral: #FFF8E1; /* Soft cream */
+  --text: #5D4037; /* Deep brown */
+  --highlight: #D32F2F; /* Spice red */
+  --background: #FFFFFF; /* Clean white */
+  --card-bg: #FFFDF7; /* Off-white */
+  --success: #388E3C; /* Fresh green */
+  --warning: #F57C00; /* Amber orange */
+}

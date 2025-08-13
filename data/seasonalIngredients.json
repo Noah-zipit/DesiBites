@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Spinach",
+    "description": "Leafy green vegetable that's versatile and nutrient-rich, perfect for salads, sautés, and curries.",
+    "category": "Vegetable",
+    "season": "Spring",
+    "peakMonth": "April",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/spinach.jpg",
+    "id": "spinach"
+  },
+  {
+    "name": "Asparagus",
+    "description": "Tender spring vegetable with earthy flavor, ideal for roasting, grilling, or adding to pasta dishes.",
+    "category": "Vegetable",
+    "season": "Spring",
+    "peakMonth": "April",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/asparagus.jpg",
+    "id": "asparagus"
+  },
+  {
+    "name": "Peas",
+    "description": "Sweet spring legumes perfect for adding color and flavor to risottos, pastas, and curries.",
+    "category": "Vegetable",
+    "season": "Spring",
+    "peakMonth": "May",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/peas.jpg",
+    "id": "peas"
+  },
+  {
+    "name": "Strawberries",
+    "description": "Sweet, juicy berries that are perfect for desserts, smoothies, or enjoying fresh.",
+    "category": "Fruit",
+    "season": "Spring",
+    "peakMonth": "May",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/strawberries.jpg",
+    "id": "strawberries"
+  },
+  {
+    "name": "Mint",
+    "description": "Aromatic herb with cooling properties, excellent for beverages, salads, and many Indian dishes.",
+    "category": "Herb",
+    "season": "Spring",
+    "peakMonth": "May",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/mint.jpg",
+    "id": "mint"
+  },
+  {
+    "name": "Tomatoes",
+    "description": "Versatile summer fruit used in countless dishes from salads to sauces and curries.",
+    "category": "Vegetable",
+    "season": "Summer",
+    "peakMonth": "July",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/tomatoes.jpg",
+    "id": "tomatoes"
+  },
+  {
+    "name": "Eggplant",
+    "description": "Purple vegetable with meaty texture, perfect for grilling, roasting, or using in curries like baingan bharta.",
+    "category": "Vegetable",
+    "season": "Summer",
+    "peakMonth": "August",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/eggplant.jpg",
+    "id": "eggplant"
+  },
+  {
+    "name": "Corn",
+    "description": "Sweet summer grain used in various forms in Indian cuisine, from roasted street food to curries.",
+    "category": "Vegetable",
+    "season": "Summer",
+    "peakMonth": "July",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/corn.jpg",
+    "id": "corn"
+  },
+  {
+    "name": "Mango",
+    "description": "The king of fruits in India, sweet and juicy, used in desserts, chutneys, and pickles.",
+    "category": "Fruit",
+    "season": "Summer",
+    "peakMonth": "June",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/mango.jpg",
+    "id": "mango"
+  },
+  {
+    "name": "Basil",
+    "description": "Aromatic herb used in various cuisines, including some regional Indian dishes and fusion recipes.",
+    "category": "Herb",
+    "season": "Summer",
+    "peakMonth": "July",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/basil.jpg",
+    "id": "basil"
+  },
+  {
+    "name": "Pumpkin",
+    "description": "Versatile fall vegetable used in curries, soups, and sweet dishes in Indian cuisine.",
+    "category": "Vegetable",
+    "season": "Fall",
+    "peakMonth": "October",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/pumpkin.jpg",
+    "id": "pumpkin"
+  },
+  {
+    "name": "Cauliflower",
+    "description": "Versatile vegetable used in numerous Indian dishes, from aloo gobi to pickles and curries.",
+    "category": "Vegetable",
+    "season": "Fall",
+    "peakMonth": "November",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/cauliflower.jpg",
+    "id": "cauliflower"
+  },
+  {
+    "name": "Sweet Potatoes",
+    "description": "Nutritious root vegetable used in both sweet and savory dishes in Indian cuisine.",
+    "category": "Vegetable",
+    "season": "Fall",
+    "peakMonth": "November",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/sweet-potatoes.jpg",
+    "id": "sweet-potatoes"
+  },
+  {
+    "name": "Apples",
+    "description": "Crisp fall fruit used in chutneys, desserts, and some regional Indian dishes.",
+    "category": "Fruit",
+    "season": "Fall",
+    "peakMonth": "October",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/apples.jpg",
+    "id": "apples"
+  },
+  {
+    "name": "Sage",
+    "description": "Aromatic herb that pairs well with fall vegetables, used in some fusion Indian dishes.",
+    "category": "Herb",
+    "season": "Fall",
+    "peakMonth": "October",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/sage.jpg",
+    "id": "sage"
+  },
+  {
+    "name": "Carrots",
+    "description": "Sweet root vegetable used in numerous Indian dishes, from gajar halwa to sabzis and salads.",
+    "category": "Vegetable",
+    "season": "Winter",
+    "peakMonth": "January",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/carrots.jpg",
+    "id": "carrots"
+  },
+  {
+    "name": "Mustard Greens",
+    "description": "Peppery greens commonly used in North Indian dishes like sarson ka saag.",
+    "category": "Vegetable",
+    "season": "Winter",
+    "peakMonth": "January",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/mustard-greens.jpg",
+    "id": "mustard-greens"
+  },
+  {
+    "name": "Turnips",
+    "description": "Root vegetable used in various Indian regional cuisines, particularly in North India.",
+    "category": "Vegetable",
+    "season": "Winter",
+    "peakMonth": "January",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/turnips.jpg",
+    "id": "turnips"
+  },
+  {
+    "name": "Oranges",
+    "description": "Citrus fruit used in desserts, beverages, and some regional chutneys in Indian cuisine.",
+    "category": "Fruit",
+    "season": "Winter",
+    "peakMonth": "January",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/oranges.jpg",
+    "id": "oranges"
+  },
+  {
+    "name": "Coriander",
+    "description": "Essential herb in Indian cuisine, used as a garnish and flavor enhancer in countless dishes.",
+    "category": "Herb",
+    "season": "Winter",
+    "peakMonth": "December",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/coriander.jpg",
+    "id": "coriander"
+  }
+]
+  {
+    "name": "Garlic",
+    "description": "Aromatic bulb used in various Indian dishes for flavoring and health benefits.",
+    "category": "Herb",
+    "season": "Winter",
+    "peakMonth": "December",
+    "hemisphere": "northern",
+    "imageUrl": "/images/ingredients/garlic.jpg",
+    "id": "garlic"
+  }
+    {
+        "name": "Ginger",
+        "description": "Spicy root used in Indian cooking for flavor and medicinal properties, essential in many curries and teas.",
+        "category": "Herb",
+        "season": "Winter",
+        "peakMonth": "December",
+        "hemisphere": "northern",
+        "imageUrl": "/images/ingredients/ginger.jpg",
+        "id": "ginger"
+    }
